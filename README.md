@@ -1,83 +1,63 @@
-# Projeto Trivia React Redux
+<p align="center">
+  <img src="https://cdn.simpleicons.org/react/8B5CF6" width="96" alt="Trivia">
+</p>
 
-Este é um projeto de um jogo de trivia desenvolvido em JavaScript, utilizando, React e Redux para gerenciamento de estado. O objetivo do projeto é criar uma aplicação interativa onde os usuários possam responder perguntas de trivia.
+<h1 align="center">Trivia</h1>
+
+<p align="center">
+
+![linguagem](https://img.shields.io/badge/linguagem-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![stack](https://img.shields.io/badge/stack-React-087EA4?logo=react&logoColor=white)
+![stack](https://img.shields.io/badge/stack-Redux-764ABC?logo=redux&logoColor=white)
+![status](https://img.shields.io/badge/status-concluído-2EA44F)
+
+</p>
+
+> Jogo de perguntas e respostas com pontuação, cronômetro e ranking, usando a API Open Trivia DB.
+
+> [!NOTE]
+> Projeto desenvolvido durante o curso de Desenvolvimento Web da [Trybe](https://www.betrybe.com/). Veja todos os projetos do curso em [trybe-learning](https://github.com/antonioclp/trybe-learning).
 
 ## Funcionalidades
 
-- Exibição de perguntas.
-- Opções de resposta para cada pergunta.
-- Feedback imediato sobre a resposta escolhida.
-- Controle de pontuação do jogador.
-- Exibição de ranking com as melhores pontuações.
+- Exibição de perguntas com alternativas
+- Feedback imediato da resposta
+- Pontuação por dificuldade e tempo
+- Ranking com as melhores pontuações
+- Avatar do jogador via Gravatar
 
-## Dependências
+## Tecnologias
 
-O projeto utiliza as seguintes dependências:
+| Camada | Tecnologias |
+| --- | --- |
+| Front-end | React 18, Redux, Redux Thunk, React Router 5 |
+| Testes | React Testing Library, Jest |
 
-- "@redux-devtools/extension": "3.2.2"
-- "@testing-library/jest-dom": "^5.16.5"
-- "@testing-library/user-event": "^13.0.0"
-- "crypto-js": "^4.1.1"
-- "prop-types": "^15.8.1"
-- "react": "^18.2.0"
-- "react-dom": "^18.2.0"
-- "react-redux": "^8.0.2"
-- "react-router-dom": "^5.3.3"
-- "react-scripts": "^5.0.1"
-- "redux": "^4.2.0"
-- "redux-thunk": "^2.4.1"
+## Requisitos
 
-```json
-"dependencies": {
-    "@redux-devtools/extension": "3.2.2",
-    "@testing-library/jest-dom": "^5.16.5",
-    "@testing-library/user-event": "^13.0.0",
-    "crypto-js": "^4.1.1",
-    "prop-types": "^15.8.1",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-redux": "^8.0.2",
-    "react-router-dom": "^5.3.3",
-    "react-scripts": "^5.0.1",
-    "redux": "^4.2.0",
-    "redux-thunk": "^2.4.1"
-  }
+- Node.js 16 (o `package.json` exige essa versão; use o [nvm](https://github.com/nvm-sh/nvm) com o `.nvmrc` do projeto)
+- npm
+
+## Como executar
+
+```bash
+git clone https://github.com/antonioclp/project-trivia.git
+cd project-trivia
+nvm install 16
+nvm use 16
+npm install
+npm start
 ```
 
-## Scripts
+## Testes
 
-O projeto possui os seguintes scripts:
-
-- `start`: Inicia o servidor de desenvolvimento.
-- `build`: Cria a versão otimizada para produção do projeto.
-- `test`: Executa os testes unitários.
-- `test:watch`: Executa os testes em modo observação.
-- `test:coverage`: Executa os testes e gera um relatório de cobertura.
-- `lint:styles`: Executa a verificação de linting nos arquivos CSS.
-- `lint`: Executa a verificação de linting nos arquivos JavaScript e JSX.
-- `cy`: Executa os testes end-to-end.
-- `cy:open`: Abre o Cypress para executar testes end-to-end no navegador Chrome.
-
-```json
-"scripts": {
-    "cy": "env CY_CLI=true cypress run",
-    "cy:open": "cypress open --e2e --browser chrome",
-    "start": "react-scripts start ESLINT_NO_DEV_ERRORS=true",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "test:watch": "react-scripts test --watchAll",
-    "eject": "react-scripts eject",
-    "test:coverage": "react-scripts test --coverage --watchAll=false",
-    "lint:styles": "npx stylelint '**/*.css'",
-    "lint": "eslint --no-inline-config --no-error-on-unmatched-pattern -c .eslintrc.json . --ext .js,.jsx"
-  }
+```bash
+npm test
+npm run test:coverage
 ```
 
-## Equipe de Desenvolvimento
+## Autoria
 
-O projeto foi desenvolvido por uma equipe de 4 pessoas:
+Projeto desenvolvido em equipe. [Antonio Santana](https://www.linkedin.com/in/antoniosgn/) participou do desenvolvimento.
 
-- [Antônio Santana](https://github.com/AntonioSsantana)
-- [João Victor Schiavon](https://github.com/joaovictorschiavon)
-- [Raphael Pacheco](https://github.com/RaphaelPach)
-- [Iorran Ditscheiner](https://github.com/IorranDits)
+[LinkedIn](https://www.linkedin.com/in/antoniosgn/) · [GitHub](https://github.com/antonioclp)
